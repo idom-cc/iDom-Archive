@@ -50,7 +50,7 @@
 > - **Key Excerpt 02**: Psychological Mechanism: Through Stoller’s erotization of trauma and Freud’s repetition compulsion, the unconscious converts yesterday’s involuntary degradation into today’s authorized pleasure—disarming the threat.
 > - **Key Excerpt 03**: The Law of Order: Inside a sanctuary governed by safeword sovereignty and grounded aftercare, claiming this desire without apology constitutes a rightful psychological reckoning—and a redemption that rewrites the ending.
 
-### 03. [Why Do Fathers’ Most Indulged Daughters Become the Truest Subs and Masochists? On the Weightlessness of Privilege, Hedonic Blunting, and Laying Down the Crown](https://idom.cc/en/archives/why-pampered-privileged-women-become-true-submissives)
+### 03. [Why Do Fathers’ Most Indulged Daughters Become the Truest Subs and Masochists? On the Burden of Self-Command, Hedonic Blunting, and Laying Down the Crown](https://idom.cc/en/archives/why-pampered-privileged-women-become-true-submissives)
 <sub>Collection: <b>Discipline & Roses</b> | Cataloged: <code>2026-05-20</code> | <a href="https://idom.cc/en/archives/why-pampered-privileged-women-become-true-submissives">Read Full Dossier ↗</a></sub>
 
 > **Abstract**: Dismantling the cliché that only deprivation produces Subs and masochists. Drawing on Veblen’s logic of psychological luxury, Winnicott’s hunger for boundaries, and neural hedonic blunting, this essay examines why women raised in comfort and paternal indulgence often develop the purest craving for control and submission.
@@ -87,7 +87,7 @@
 | `📌 Charter` | **[iDom Preface & Contract: Before Surrendering Control, Understand the Psychological Order and Its Non-Negotiable Laws](https://idom.cc/en/archives/idom-rules-and-contract)** | `Rules & Safety` | `2022-12-21` |
 | `VOL.2026.29` | **[Why Even "Shyness" Is a Disgraceful Betrayal of Soul and Contract in D/s Order](https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)** | `Dominance Notes` | `2026-07-02` |
 | `VOL.2026.28` | **[Why Women Who Were Bullied Feel Arousal in Humiliation—and Crushing Guilt Afterward: Repetition Compulsion, the Erotization of Trauma, and Redemption Through D/s Order](https://idom.cc/en/archives/trauma-erotization-repetition-compulsion-sub-redemption)** | `Dominance Notes` | `2026-06-21` |
-| `VOL.2026.27` | **[Why Do Fathers’ Most Indulged Daughters Become the Truest Subs and Masochists? On the Weightlessness of Privilege, Hedonic Blunting, and Laying Down the Crown](https://idom.cc/en/archives/why-pampered-privileged-women-become-true-submissives)** | `Discipline & Roses` | `2026-05-20` |
+| `VOL.2026.27` | **[Why Do Fathers’ Most Indulged Daughters Become the Truest Subs and Masochists? On the Burden of Self-Command, Hedonic Blunting, and Laying Down the Crown](https://idom.cc/en/archives/why-pampered-privileged-women-become-true-submissives)** | `Discipline & Roses` | `2026-05-20` |
 | `VOL.2026.26` | **[Subculture as a Badge of Rebellion: Why Self-Proclaimed Brat Pseudo-Subs and "Pseudo-Lesbians" Perform the Same Identity](https://idom.cc/en/archives/subculture-rebellion-performative-sub-brat-psychology)** | `Dominance Notes` | `2026-04-18` |
 | `VOL.2025.25` | **[Why So Many Women's Sub and Masochist Identities Are Pure Armchair Fantasy: Adolescent Emotional Neglect, Unspeakable Desire, and Orgasmic Conditioning](https://idom.cc/en/archives/adolescent-emotional-neglect-fantasy-pseudo-sub-masochism)** | `Dominance Notes` | `2025-11-22` |
 | `VOL.2025.24` | **[Why Do Young Women Gravitate Toward Older Men? Neurodevelopmental Lag, Intersubjective Recognition, and the Collapse of D/s Transferential Authority](https://idom.cc/en/archives/why-young-women-submissives-crave-older-dominant-men)** | `Dominance Notes` | `2025-09-07` |
@@ -121,7 +121,7 @@
 
 - 📕 **[Archive Dossiers (Complete Index)](https://idom.cc/en/categories/tong-yu-juan-zong)** — Full catalog of essays on psychological dominance, voluntary submission, and structured relational order.
 - ✒️ **[Dominance Notes](https://idom.cc/en/categories/zhi-pei-shou-ji)** — Cold intimacy, psychological containers, transferential authority, and screening out pseudo-Doms and pseudo-Subs.
-- 🌹 **[Discipline &amp; Roses](https://idom.cc/en/categories/jie-chi-yu-mei-gui)** — Controlled pain thresholds, weightlessness of privilege, erotization of trauma, and structured aftercare.
+- 🌹 **[Discipline &amp; Roses](https://idom.cc/en/categories/jie-chi-yu-mei-gui)** — Controlled pain thresholds, the burden of self-command, erotization of trauma, and structured aftercare.
 - 🕯️ **[Protocols &amp; Echoes](https://idom.cc/en/categories/zhi-ling-yu-hui-xiang)** — Daily conditioning prompts, structured reading lists, and submissive self-examination.
 - 🛡️ **[Rules &amp; Safety](https://idom.cc/en/categories/gui-ze-yu-an-quan)** — SSC/RACK informed consent, safeword sovereignty, sub-drop recovery protocols, and secular marriage boundaries.
 - ☕ **[Essays &amp; Notes](https://idom.cc/en/categories/sui-bi-za-tan)** — The Curator’s reflections on modern relationships, subcultural distortion, and mental friction outside the scene.
