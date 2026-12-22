@@ -34,7 +34,12 @@
 
 ## ✒️ 最新深度卷宗与核心痛点切片（Featured Dossiers）
 
-### 01. [《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
+### 01. [《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)
+<sub>📂 隶属分卷：<b>规则与安全</b> ｜ 🗓️ 归档日期：<code>2026-12-22</code> ｜ 🔗 <a href="https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority">阅读完整卷宗 ↗</a></sub>
+
+> **提要**：直指 SSC 与 RACK 准入式程序伦理在跨时间精神支配中的结构性盲区，划清自主内化与依赖萎缩、心理容器与情感操控的硬边界，以权威的受托重量阐明“引路之人，目有深渊”的现实法则。
+
+### 02. [《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
 <sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-07-02</code> ｜ 🔗 <a href="https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：以现象学与存在主义手术刀彻底剖开 D/s 关系中“谈欲色变”与“欲拒还迎”的伪善本质：阐明肉身与感官为何是精神统御不可替代的实体祭坛，并直指顺从者在上位者面前的“害羞”并非纯情，而是自恋的保留地，是对引导者的亵渎，更是对自己真实灵魂的懦弱背叛。
@@ -43,7 +48,7 @@
 > - **核心切片 02**：02 / 心理机制：现象学早就扒下了“害羞”的底裤：你在上位者面前闪躲扭捏，说明你脑子里装的根本不是指令，而是舍不得放下的世俗自恋。
 > - **核心切片 03**：03 / 秩序法则：替自己的欲望感到羞耻，既是在侮辱接管你的人，更是在背叛你苦熬多年才敢面对的真实灵魂；真正的虔诚唯有彻底的透明。
 
-### 02. [《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)
+### 03. [《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)
 <sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-06-21</code> ｜ 🔗 <a href="https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：深度共情并解构为何早年遭受过同伴欺凌的女生，成年后会对羞辱与压制产生强烈快感，却又在事后陷入“被看穿的羞耻”与自责：从神经痛感熔断、斯托勒“创伤色情化”与弗洛伊德“强迫性重复”揭示其大脑自救本质，并阐明真正的上位者如何通过安全词与事后安抚完成秩序救赎。
@@ -52,7 +57,7 @@
 > - **核心切片 02**：心理机制：基于斯托勒“创伤色情化”与弗洛伊德“强迫性重复”，潜意识通过将昔日被动的屈辱改写为主动授权的快感，完成对阴影的缴械。
 > - **核心切片 03**：秩序法则：在握有安全词主权与温存事后安抚的结界里，坦然享受这份欲望是一场堂堂正正的心理复仇，更是一次改写结局的秩序救赎。
 
-### 03. [《为什么被父亲娇惯的宠儿反而容易成为真正的 Sub 和 M？论特权失重、享乐钝化与卸下皇冠的心理必然》](https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives)
+### 04. [《为什么被父亲娇惯的宠儿反而容易成为真正的 Sub 和 M？论特权失重、享乐钝化与卸下皇冠的心理必然》](https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives)
 <sub>📂 隶属分卷：<b>戒尺与玫瑰</b> ｜ 🗓️ 归档日期：<code>2026-05-20</code> ｜ 🔗 <a href="https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：彻底推翻“缺爱与苦难才会造就 Sub/M”的世俗偏见：从凡勃伦的精神奢侈品逻辑、温尼科特的边界饥渴与神经享乐钝化切入，剖析为何从小被父辈捧在手心、顺风顺水的天之骄女，反而最容易产生真实而纯粹的受控与臣服需求。
@@ -61,7 +66,7 @@
 > - **核心切片 02**：心理机制：长期处于无人敢忤逆的无重力温室，会导致多巴胺对世俗讨好彻底钝化，迫使潜意识去寻找一面撞不穿的规则铁墙。
 > - **核心切片 03**：秩序法则：天之骄女的臣服源于安全感盈余而非乞讨；唯有在眼界与克制力上全面碾压的真秩序，才配让你心甘情愿摘下皇冠。
 
-### 04. [《亚文化作为叛逆勋章：为什么自称 Brat 的伪 Sub 与“伪女同”本质上是同一种身份表演？》](https://idom.cc/archives/subculture-rebellion-performative-sub-brat-psychology)
+### 05. [《亚文化作为叛逆勋章：为什么自称 Brat 的伪 Sub 与“伪女同”本质上是同一种身份表演？》](https://idom.cc/archives/subculture-rebellion-performative-sub-brat-psychology)
 <sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-04-18</code> ｜ 🔗 <a href="https://idom.cc/archives/subculture-rebellion-performative-sub-brat-psychology">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：从埃里克森“消极同一性”、戈夫曼拟剧论与拉康“歇斯底里话语”深度解构圈内泛滥的身份表演者：剖析为何许多年轻女生将 Sub 标签当作与青春期“伪女同”同源的叛逆社交货币，以及自称 Brat 的群体如何借由无休止的挑衅作闹，实施反向控制与“弑神游戏”。
@@ -70,23 +75,15 @@
 > - **核心切片 02**：心理机制：基于戈夫曼拟剧论与拉康歇斯底里话语，揭开自称 Brat 的伪 Sub 借无休止作闹实现反向控制与“弑神”的潜意识闭环。
 > - **核心切片 03**：秩序法则：真正的臣服发生在没有聚光灯与观众的后台；任何试图用挑衅消耗上位者定力的表演者，都将在规则边界外被直接清退。
 
-### 05. [《为什么很多女生的 Sub 与 M 属性只是“叶公好龙”？论青春期情感忽视、难以启齿的欲望与高潮错觉固化》](https://idom.cc/archives/adolescent-emotional-neglect-fantasy-pseudo-sub-masochism)
-<sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2025-11-22</code> ｜ 🔗 <a href="https://idom.cc/archives/adolescent-emotional-neglect-fantasy-pseudo-sub-masochism">阅读完整卷宗 ↗</a></sub>
-
-> **提要**：深度剖析为何大量自称重度 M 或 Sub 的女生在真实实践中会沦为“叶公好龙”：从青春期过早接触二次元暗黑符号的神经印刻、父母情感忽视与谈性色变引发的超我免责防御，到借由自慰高潮反复强化虚假受虐快感的赫布突触固化机制。
->
-> - **核心切片 01**：青春期隐性情感忽视留下的“客体饥渴”，常被大脑误译为对极端控制与痛感的渴望——她真正贪恋的不是皮鞭，而是高浓度、不转移的绝对注视。
-> - **核心切片 02**：当女性无法在道德安全感中正视自身的原始情欲，“被强迫”与“受虐幻想”便成了绕过超我羞耻审查的免责借口，并在反复自慰高潮中被神经回路奖赏固化。
-> - **核心切片 03**：幻觉中的臣服只取高潮不付代价；一旦进入真实的 D/s 秩序与日常规训，缺乏契约耐受力的“叶公好龙型伪 Sub”便会在权力落地的第一秒仓皇逃离。
-
 
 ---
 
-## 📚 历年馆藏卷宗全编年表（Since 2022 Chronological Index · 共 30 卷）
+## 📚 历年馆藏卷宗全编年表（Since 2022 Chronological Index · 共 31 卷）
 
 | 馆藏编号 | 卷宗文献题名（点击直达全文） | 所属分卷 | 归档日期 |
 | :---: | :--- | :---: | :---: |
 | `📌 创馆宪章` | **[《iDom 序言与契约：在交付控制权之前，请先读懂这里的精神秩序与底线法则》](https://idom.cc/archives/idom-rules-and-contract)** | `规则与安全` | `2022-12-21` |
+| `VOL.2026.30` | **[《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)** | `规则与安全` | `2026-12-22` |
 | `VOL.2026.29` | **[《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)** | `支配手记` | `2026-07-02` |
 | `VOL.2026.28` | **[《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)** | `支配手记` | `2026-06-21` |
 | `VOL.2026.27` | **[《为什么被父亲娇惯的宠儿反而容易成为真正的 Sub 和 M？论特权失重、享乐钝化与卸下皇冠的心理必然》](https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives)** | `戒尺与玫瑰` | `2026-05-20` |
