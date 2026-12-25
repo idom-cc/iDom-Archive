@@ -32,17 +32,22 @@
 
 ## ✒️ Featured Dossiers
 
-### 01. [Authority Without Ownership: Restraint, the Ruler, and the Architecture of a Psychological Container](https://idom.cc/en/archives/restraint-of-a-true-dominant)
+### 01. [Chosen Structure: What True Submission Surrenders—and What It Refuses to Surrender](https://idom.cc/en/archives/chosen-structure-what-true-submission-surrenders)
+<sub>Collection: <b>Protocols & Echoes</b> | Cataloged: <code>2026-12-24</code> | <a href="https://idom.cc/en/archives/chosen-structure-what-true-submission-surrenders">Read Full Dossier ↗</a></sub>
+
+> **Abstract**: Answering modern liberalism's dismissal of voluntary submission while stripping away dependency and performance, mapping the strict ledger of what genuine submission entrusts and what it refuses to surrender.
+
+### 02. [Authority Without Ownership: Restraint, the Ruler, and the Architecture of a Psychological Container](https://idom.cc/en/archives/restraint-of-a-true-dominant)
 <sub>Collection: <b>Dominance Notes</b> | Cataloged: <code>2026-12-23</code> | <a href="https://idom.cc/en/archives/restraint-of-a-true-dominant">Read Full Dossier ↗</a></sub>
 
 > **Abstract**: Separating genuine dominance from performative intimidation, elevating the ruler as a discipline bound first to the dominant's own hand, and defining the finite power and non-transferable responsibility of a stable psychological container.
 
-### 02. [The Ethics of Guidance: The Abyss Behind Psychological Authority](https://idom.cc/en/archives/ethics-of-guidance-abyss-behind-psychological-authority)
+### 03. [The Ethics of Guidance: The Abyss Behind Psychological Authority](https://idom.cc/en/archives/ethics-of-guidance-abyss-behind-psychological-authority)
 <sub>Collection: <b>Rules & Safety</b> | Cataloged: <code>2026-12-22</code> | <a href="https://idom.cc/en/archives/ethics-of-guidance-abyss-behind-psychological-authority">Read Full Dossier ↗</a></sub>
 
 > **Abstract**: Why procedural SSC and RACK entry standards break down under sustained psychological authority, how to separate autonomous integration from coercive extraction, and why fiduciary weight demands that rules bind the dominant first.
 
-### 03. [Why Even "Shyness" Is a Disgraceful Betrayal of Soul and Contract in D/s Order](https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
+### 04. [Why Even "Shyness" Is a Disgraceful Betrayal of Soul and Contract in D/s Order](https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
 <sub>Collection: <b>Dominance Notes</b> | Cataloged: <code>2026-07-02</code> | <a href="https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission">Read Full Dossier ↗</a></sub>
 
 > **Abstract**: A phenomenological and existential indictment of squeamishness and coy resistance in D/s dynamics: why the body and its senses are the irreplaceable physical altar of psychological dominance, and why a Submissive's "shyness" before the Dominant is never innocence—it is hoarded narcissism, an insult to the man commanding her, and a cowardly betrayal of her own soul.
@@ -51,7 +56,7 @@
 > - **Key Excerpt 02**: 02 / The Psychological Mechanism: Phenomenology stripped "shyness" bare long ago. When you flinch and demure before the Dominant, your mind is not holding his command—it is guarding the worldly narcissism you refuse to relinquish.
 > - **Key Excerpt 03**: 03 / The Law of Order: Feeling ashamed of your own hunger insults the Dominant and betrays the true soul you spent years struggling to confront. Real devotion knows only absolute transparency.
 
-### 04. [Why Women Who Were Bullied Feel Arousal in Humiliation—and Crushing Guilt Afterward: Repetition Compulsion, the Erotization of Trauma, and Redemption Through D/s Order](https://idom.cc/en/archives/trauma-erotization-repetition-compulsion-sub-redemption)
+### 05. [Why Women Who Were Bullied Feel Arousal in Humiliation—and Crushing Guilt Afterward: Repetition Compulsion, the Erotization of Trauma, and Redemption Through D/s Order](https://idom.cc/en/archives/trauma-erotization-repetition-compulsion-sub-redemption)
 <sub>Collection: <b>Dominance Notes</b> | Cataloged: <code>2026-06-21</code> | <a href="https://idom.cc/en/archives/trauma-erotization-repetition-compulsion-sub-redemption">Read Full Dossier ↗</a></sub>
 
 > **Abstract**: A clinical, unsentimental analysis of why women who endured peer bullying in youth often experience acute arousal from humiliation and dominance as adults—followed by the shame of exposure and brutal self-reproach. Tracing neural pain-gating, Robert Stoller’s erotization of trauma, and Freud’s repetition compulsion, this essay examines the brain’s survival architecture and explains how a true Dominant uses safewords and aftercare to rewrite the script through order.
@@ -60,23 +65,15 @@
 > - **Key Excerpt 02**: Psychological Mechanism: Through Stoller’s erotization of trauma and Freud’s repetition compulsion, the unconscious converts yesterday’s involuntary degradation into today’s authorized pleasure—disarming the threat.
 > - **Key Excerpt 03**: The Law of Order: Inside a sanctuary governed by safeword sovereignty and grounded aftercare, claiming this desire without apology constitutes a rightful psychological reckoning—and a redemption that rewrites the ending.
 
-### 05. [Why Do Fathers’ Most Indulged Daughters Become the Truest Subs and Masochists? On the Burden of Self-Command, Hedonic Blunting, and Laying Down the Crown](https://idom.cc/en/archives/why-pampered-privileged-women-become-true-submissives)
-<sub>Collection: <b>Discipline & Roses</b> | Cataloged: <code>2026-05-20</code> | <a href="https://idom.cc/en/archives/why-pampered-privileged-women-become-true-submissives">Read Full Dossier ↗</a></sub>
-
-> **Abstract**: Dismantling the cliché that only deprivation produces Subs and masochists. Drawing on Veblen’s logic of psychological luxury, Winnicott’s hunger for boundaries, and neural hedonic blunting, this essay examines why women raised in comfort and paternal indulgence often develop the purest craving for control and submission.
->
-> - **Key Excerpt 01**: The Myth Shattered: Submission has never belonged to the downtrodden. Precisely because you were well-shielded and raised in ease can you afford the luxury of surrendering privilege.
-> - **Key Excerpt 02**: Psychological Mechanism: Years inside a zero-gravity hothouse where no one dares contradict you blunt dopamine to ordinary flattery, driving the unconscious toward an immovable wall of rules.
-> - **Key Excerpt 03**: The Law of Order: A favored daughter’s submission springs from surplus security, not desperation. Only genuine order—superior in judgment and self-restraint—earns the right to make you lay down your crown.
-
 
 ---
 
-## 📚 Complete Chronological Index (Since 2022 · 31 Dossiers)
+## 📚 Complete Chronological Index (Since 2022 · 32 Dossiers)
 
 | Catalog No. | Dossier Title | Collection | Cataloged |
 | :---: | :--- | :---: | :---: |
 | `📌 Charter` | **[iDom Preface & Contract: Before Surrendering Control, Understand the Psychological Order and Its Non-Negotiable Laws](https://idom.cc/en/archives/idom-rules-and-contract)** | `Rules & Safety` | `2022-12-21` |
+| `VOL.2026.31` | **[Chosen Structure: What True Submission Surrenders—and What It Refuses to Surrender](https://idom.cc/en/archives/chosen-structure-what-true-submission-surrenders)** | `Protocols & Echoes` | `2026-12-24` |
 | `VOL.2026.30` | **[Authority Without Ownership: Restraint, the Ruler, and the Architecture of a Psychological Container](https://idom.cc/en/archives/restraint-of-a-true-dominant)** | `Dominance Notes` | `2026-12-23` |
 | `VOL.2026.29` | **[The Ethics of Guidance: The Abyss Behind Psychological Authority](https://idom.cc/en/archives/ethics-of-guidance-abyss-behind-psychological-authority)** | `Rules & Safety` | `2026-12-22` |
 | `VOL.2026.28` | **[Why Even "Shyness" Is a Disgraceful Betrayal of Soul and Contract in D/s Order](https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)** | `Dominance Notes` | `2026-07-02` |

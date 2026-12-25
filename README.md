@@ -34,17 +34,22 @@
 
 ## ✒️ 最新深度卷宗与核心痛点切片（Featured Dossiers）
 
-### 01. [《无占有的权威：克制、戒尺与心理容器的门槛》](https://idom.cc/archives/restraint-of-a-true-dominant)
+### 01. [《自愿的秩序：真臣服交付什么，又绝不交付什么》](https://idom.cc/archives/chosen-structure-what-true-submission-surrenders)
+<sub>📂 隶属分卷：<b>指令与回响</b> ｜ 🗓️ 归档日期：<code>2026-12-24</code> ｜ 🔗 <a href="https://idom.cc/archives/chosen-structure-what-true-submission-surrenders">阅读完整卷宗 ↗</a></sub>
+
+> **提要**：回应现代自由主义对自愿臣服的软弱指控，清扫亚文化市场中混淆顺从、依附与表演的伪臣服乱象，以清晰的交付清单与底线红线阐明“秩序即自由，臣服即归宿”的主体性根基。
+
+### 02. [《无占有的权威：克制、戒尺与心理容器的门槛》](https://idom.cc/archives/restraint-of-a-true-dominant)
 <sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-12-23</code> ｜ 🔗 <a href="https://idom.cc/archives/restraint-of-a-true-dominant">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：剥离把恐吓与占有欲误认作权威的伪支配幻觉，以“执戒尺者，心存敬畏”确立戒尺的自我约束本质，阐明心理容器的有限承托边界与冷峻筛选门槛，界定权力有限而责任持续不可转嫁的无占有权威。
 
-### 02. [《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)
+### 03. [《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)
 <sub>📂 隶属分卷：<b>规则与安全</b> ｜ 🗓️ 归档日期：<code>2026-12-22</code> ｜ 🔗 <a href="https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：直指 SSC 与 RACK 准入式程序伦理在跨时间精神支配中的结构性盲区，划清自主内化与依赖萎缩、心理容器与情感操控的硬边界，以权威的受托重量阐明“引路之人，目有深渊”的现实法则。
 
-### 03. [《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
+### 04. [《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
 <sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-07-02</code> ｜ 🔗 <a href="https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：以现象学与存在主义手术刀彻底剖开 D/s 关系中“谈欲色变”与“欲拒还迎”的伪善本质：阐明肉身与感官为何是精神统御不可替代的实体祭坛，并直指顺从者在上位者面前的“害羞”并非纯情，而是自恋的保留地，是对引导者的亵渎，更是对自己真实灵魂的懦弱背叛。
@@ -53,7 +58,7 @@
 > - **核心切片 02**：02 / 心理机制：现象学早就扒下了“害羞”的底裤：你在上位者面前闪躲扭捏，说明你脑子里装的根本不是指令，而是舍不得放下的世俗自恋。
 > - **核心切片 03**：03 / 秩序法则：替自己的欲望感到羞耻，既是在侮辱接管你的人，更是在背叛你苦熬多年才敢面对的真实灵魂；真正的虔诚唯有彻底的透明。
 
-### 04. [《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)
+### 05. [《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)
 <sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-06-21</code> ｜ 🔗 <a href="https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：深度共情并解构为何早年遭受过同伴欺凌的女生，成年后会对羞辱与压制产生强烈快感，却又在事后陷入“被看穿的羞耻”与自责：从神经痛感熔断、斯托勒“创伤色情化”与弗洛伊德“强迫性重复”揭示其大脑自救本质，并阐明真正的上位者如何通过安全词与事后安抚完成秩序救赎。
@@ -62,23 +67,15 @@
 > - **核心切片 02**：心理机制：基于斯托勒“创伤色情化”与弗洛伊德“强迫性重复”，潜意识通过将昔日被动的屈辱改写为主动授权的快感，完成对阴影的缴械。
 > - **核心切片 03**：秩序法则：在握有安全词主权与温存事后安抚的结界里，坦然享受这份欲望是一场堂堂正正的心理复仇，更是一次改写结局的秩序救赎。
 
-### 05. [《为什么被父亲娇惯的宠儿反而容易成为真正的 Sub 和 M？论特权失重、享乐钝化与卸下皇冠的心理必然》](https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives)
-<sub>📂 隶属分卷：<b>戒尺与玫瑰</b> ｜ 🗓️ 归档日期：<code>2026-05-20</code> ｜ 🔗 <a href="https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives">阅读完整卷宗 ↗</a></sub>
-
-> **提要**：彻底推翻“缺爱与苦难才会造就 Sub/M”的世俗偏见：从凡勃伦的精神奢侈品逻辑、温尼科特的边界饥渴与神经享乐钝化切入，剖析为何从小被父辈捧在手心、顺风顺水的天之骄女，反而最容易产生真实而纯粹的受控与臣服需求。
->
-> - **核心切片 01**：痛点刺破：臣服从来不是底层苦难者的专利；恰恰是因为你从小被保护得太好、活得太顺遂，才消费得起主动让渡特权的奢侈。
-> - **核心切片 02**：心理机制：长期处于无人敢忤逆的无重力温室，会导致多巴胺对世俗讨好彻底钝化，迫使潜意识去寻找一面撞不穿的规则铁墙。
-> - **核心切片 03**：秩序法则：天之骄女的臣服源于安全感盈余而非乞讨；唯有在眼界与克制力上全面碾压的真秩序，才配让你心甘情愿摘下皇冠。
-
 
 ---
 
-## 📚 历年馆藏卷宗全编年表（Since 2022 Chronological Index · 共 31 卷）
+## 📚 历年馆藏卷宗全编年表（Since 2022 Chronological Index · 共 32 卷）
 
 | 馆藏编号 | 卷宗文献题名（点击直达全文） | 所属分卷 | 归档日期 |
 | :---: | :--- | :---: | :---: |
 | `📌 创馆宪章` | **[《iDom 序言与契约：在交付控制权之前，请先读懂这里的精神秩序与底线法则》](https://idom.cc/archives/idom-rules-and-contract)** | `规则与安全` | `2022-12-21` |
+| `VOL.2026.31` | **[《自愿的秩序：真臣服交付什么，又绝不交付什么》](https://idom.cc/archives/chosen-structure-what-true-submission-surrenders)** | `指令与回响` | `2026-12-24` |
 | `VOL.2026.30` | **[《无占有的权威：克制、戒尺与心理容器的门槛》](https://idom.cc/archives/restraint-of-a-true-dominant)** | `支配手记` | `2026-12-23` |
 | `VOL.2026.29` | **[《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)** | `规则与安全` | `2026-12-22` |
 | `VOL.2026.28` | **[《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)** | `支配手记` | `2026-07-02` |
