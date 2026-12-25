@@ -35,17 +35,17 @@
 ### 01. [Chosen Structure: What True Submission Surrenders—and What It Refuses to Surrender](https://idom.cc/en/archives/chosen-structure-what-true-submission-surrenders)
 <sub>Collection: <b>Protocols & Echoes</b> | Cataloged: <code>2026-12-24</code> | <a href="https://idom.cc/en/archives/chosen-structure-what-true-submission-surrenders">Read Full Dossier ↗</a></sub>
 
-> **Abstract**: Answering modern liberalism's dismissal of voluntary submission while stripping away dependency and performance, mapping the strict ledger of what genuine submission entrusts and what it refuses to surrender.
+> **Abstract**: Why independent women choose D/s submission: mapping The Burden of Self-Command, what genuine submission entrusts, and what agency it refuses to surrender.
 
 ### 02. [Authority Without Ownership: Restraint, the Ruler, and the Architecture of a Psychological Container](https://idom.cc/en/archives/restraint-of-a-true-dominant)
 <sub>Collection: <b>Dominance Notes</b> | Cataloged: <code>2026-12-23</code> | <a href="https://idom.cc/en/archives/restraint-of-a-true-dominant">Read Full Dossier ↗</a></sub>
 
-> **Abstract**: Separating genuine dominance from performative intimidation, elevating the ruler as a discipline bound first to the dominant's own hand, and defining the finite power and non-transferable responsibility of a stable psychological container.
+> **Abstract**: Real dominant vs. narcissist in D/s: why genuine dominance begins with self-restraint, the ruler, and a finite psychological container without ownership.
 
 ### 03. [The Ethics of Guidance: The Abyss Behind Psychological Authority](https://idom.cc/en/archives/ethics-of-guidance-abyss-behind-psychological-authority)
 <sub>Collection: <b>Rules & Safety</b> | Cataloged: <code>2026-12-22</code> | <a href="https://idom.cc/en/archives/ethics-of-guidance-abyss-behind-psychological-authority">Read Full Dossier ↗</a></sub>
 
-> **Abstract**: Why procedural SSC and RACK entry standards break down under sustained psychological authority, how to separate autonomous integration from coercive extraction, and why fiduciary weight demands that rules bind the dominant first.
+> **Abstract**: Why SSC and RACK fall short under sustained psychological authority: separating ethical D/s guidance from emotional manipulation through fiduciary restraint.
 
 ### 04. [Why Even "Shyness" Is a Disgraceful Betrayal of Soul and Contract in D/s Order](https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
 <sub>Collection: <b>Dominance Notes</b> | Cataloged: <code>2026-07-02</code> | <a href="https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission">Read Full Dossier ↗</a></sub>
