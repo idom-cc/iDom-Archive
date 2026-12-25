@@ -34,12 +34,17 @@
 
 ## ✒️ 最新深度卷宗与核心痛点切片（Featured Dossiers）
 
-### 01. [《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)
+### 01. [《无占有的权威：克制、戒尺与心理容器的门槛》](https://idom.cc/archives/restraint-of-a-true-dominant)
+<sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-12-23</code> ｜ 🔗 <a href="https://idom.cc/archives/restraint-of-a-true-dominant">阅读完整卷宗 ↗</a></sub>
+
+> **提要**：剥离把恐吓与占有欲误认作权威的伪支配幻觉，以“执戒尺者，心存敬畏”确立戒尺的自我约束本质，阐明心理容器的有限承托边界与冷峻筛选门槛，界定权力有限而责任持续不可转嫁的无占有权威。
+
+### 02. [《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)
 <sub>📂 隶属分卷：<b>规则与安全</b> ｜ 🗓️ 归档日期：<code>2026-12-22</code> ｜ 🔗 <a href="https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：直指 SSC 与 RACK 准入式程序伦理在跨时间精神支配中的结构性盲区，划清自主内化与依赖萎缩、心理容器与情感操控的硬边界，以权威的受托重量阐明“引路之人，目有深渊”的现实法则。
 
-### 02. [《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
+### 03. [《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
 <sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-07-02</code> ｜ 🔗 <a href="https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：以现象学与存在主义手术刀彻底剖开 D/s 关系中“谈欲色变”与“欲拒还迎”的伪善本质：阐明肉身与感官为何是精神统御不可替代的实体祭坛，并直指顺从者在上位者面前的“害羞”并非纯情，而是自恋的保留地，是对引导者的亵渎，更是对自己真实灵魂的懦弱背叛。
@@ -48,7 +53,7 @@
 > - **核心切片 02**：02 / 心理机制：现象学早就扒下了“害羞”的底裤：你在上位者面前闪躲扭捏，说明你脑子里装的根本不是指令，而是舍不得放下的世俗自恋。
 > - **核心切片 03**：03 / 秩序法则：替自己的欲望感到羞耻，既是在侮辱接管你的人，更是在背叛你苦熬多年才敢面对的真实灵魂；真正的虔诚唯有彻底的透明。
 
-### 03. [《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)
+### 04. [《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)
 <sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-06-21</code> ｜ 🔗 <a href="https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：深度共情并解构为何早年遭受过同伴欺凌的女生，成年后会对羞辱与压制产生强烈快感，却又在事后陷入“被看穿的羞耻”与自责：从神经痛感熔断、斯托勒“创伤色情化”与弗洛伊德“强迫性重复”揭示其大脑自救本质，并阐明真正的上位者如何通过安全词与事后安抚完成秩序救赎。
@@ -57,7 +62,7 @@
 > - **核心切片 02**：心理机制：基于斯托勒“创伤色情化”与弗洛伊德“强迫性重复”，潜意识通过将昔日被动的屈辱改写为主动授权的快感，完成对阴影的缴械。
 > - **核心切片 03**：秩序法则：在握有安全词主权与温存事后安抚的结界里，坦然享受这份欲望是一场堂堂正正的心理复仇，更是一次改写结局的秩序救赎。
 
-### 04. [《为什么被父亲娇惯的宠儿反而容易成为真正的 Sub 和 M？论特权失重、享乐钝化与卸下皇冠的心理必然》](https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives)
+### 05. [《为什么被父亲娇惯的宠儿反而容易成为真正的 Sub 和 M？论特权失重、享乐钝化与卸下皇冠的心理必然》](https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives)
 <sub>📂 隶属分卷：<b>戒尺与玫瑰</b> ｜ 🗓️ 归档日期：<code>2026-05-20</code> ｜ 🔗 <a href="https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives">阅读完整卷宗 ↗</a></sub>
 
 > **提要**：彻底推翻“缺爱与苦难才会造就 Sub/M”的世俗偏见：从凡勃伦的精神奢侈品逻辑、温尼科特的边界饥渴与神经享乐钝化切入，剖析为何从小被父辈捧在手心、顺风顺水的天之骄女，反而最容易产生真实而纯粹的受控与臣服需求。
@@ -65,15 +70,6 @@
 > - **核心切片 01**：痛点刺破：臣服从来不是底层苦难者的专利；恰恰是因为你从小被保护得太好、活得太顺遂，才消费得起主动让渡特权的奢侈。
 > - **核心切片 02**：心理机制：长期处于无人敢忤逆的无重力温室，会导致多巴胺对世俗讨好彻底钝化，迫使潜意识去寻找一面撞不穿的规则铁墙。
 > - **核心切片 03**：秩序法则：天之骄女的臣服源于安全感盈余而非乞讨；唯有在眼界与克制力上全面碾压的真秩序，才配让你心甘情愿摘下皇冠。
-
-### 05. [《亚文化作为叛逆勋章：为什么自称 Brat 的伪 Sub 与“伪女同”本质上是同一种身份表演？》](https://idom.cc/archives/subculture-rebellion-performative-sub-brat-psychology)
-<sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-04-18</code> ｜ 🔗 <a href="https://idom.cc/archives/subculture-rebellion-performative-sub-brat-psychology">阅读完整卷宗 ↗</a></sub>
-
-> **提要**：从埃里克森“消极同一性”、戈夫曼拟剧论与拉康“歇斯底里话语”深度解构圈内泛滥的身份表演者：剖析为何许多年轻女生将 Sub 标签当作与青春期“伪女同”同源的叛逆社交货币，以及自称 Brat 的群体如何借由无休止的挑衅作闹，实施反向控制与“弑神游戏”。
->
-> - **核心切片 01**：痛点刺破：把项圈当成与“伪女同”同款的叛逆时尚单品，消费的只是对抗世俗的姿态，而非真实的权力交付。
-> - **核心切片 02**：心理机制：基于戈夫曼拟剧论与拉康歇斯底里话语，揭开自称 Brat 的伪 Sub 借无休止作闹实现反向控制与“弑神”的潜意识闭环。
-> - **核心切片 03**：秩序法则：真正的臣服发生在没有聚光灯与观众的后台；任何试图用挑衅消耗上位者定力的表演者，都将在规则边界外被直接清退。
 
 
 ---
@@ -83,29 +79,29 @@
 | 馆藏编号 | 卷宗文献题名（点击直达全文） | 所属分卷 | 归档日期 |
 | :---: | :--- | :---: | :---: |
 | `📌 创馆宪章` | **[《iDom 序言与契约：在交付控制权之前，请先读懂这里的精神秩序与底线法则》](https://idom.cc/archives/idom-rules-and-contract)** | `规则与安全` | `2022-12-21` |
-| `VOL.2026.30` | **[《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)** | `规则与安全` | `2026-12-22` |
-| `VOL.2026.29` | **[《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)** | `支配手记` | `2026-07-02` |
-| `VOL.2026.28` | **[《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)** | `支配手记` | `2026-06-21` |
-| `VOL.2026.27` | **[《为什么被父亲娇惯的宠儿反而容易成为真正的 Sub 和 M？论特权失重、享乐钝化与卸下皇冠的心理必然》](https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives)** | `戒尺与玫瑰` | `2026-05-20` |
-| `VOL.2026.26` | **[《亚文化作为叛逆勋章：为什么自称 Brat 的伪 Sub 与“伪女同”本质上是同一种身份表演？》](https://idom.cc/archives/subculture-rebellion-performative-sub-brat-psychology)** | `支配手记` | `2026-04-18` |
-| `VOL.2025.25` | **[《为什么很多女生的 Sub 与 M 属性只是“叶公好龙”？论青春期情感忽视、难以启齿的欲望与高潮错觉固化》](https://idom.cc/archives/adolescent-emotional-neglect-fantasy-pseudo-sub-masochism)** | `支配手记` | `2025-11-22` |
-| `VOL.2025.24` | **[《为什么年轻女性普遍迷恋“年上”？论神经发育时差、主体间承认与 D/s 移情权威的崩解》](https://idom.cc/archives/why-young-women-submissives-crave-older-dominant-men)** | `支配手记` | `2025-09-07` |
-| `VOL.2025.23` | **[《既然认领了臣服，就别立贞洁牌坊：论 D/s 关系中“谈欲色变”的伪善与感官的祭坛意义》](https://idom.cc/archives/ds-hypocrisy-of-asexual-platonism-and-boundless-psychological-pleasure)** | `支配手记` | `2025-07-08` |
-| `VOL.2025.22` | **[《如何区分自己是真正的Sub或M还是单纯缺爱？别拿D/s臣服当成换取陪伴的筹码》](https://idom.cc/archives/distinguish-true-submissive-from-loneliness-need-for-company)** | `支配手记` | `2025-06-21` |
-| `VOL.2025.21` | **[《为什么市面上 90% 的 D/s 属性测试都是玩具？附 280 项完整版 D/s 自测表（Checklist）使用指南》](https://idom.cc/archives/bdsm-checklist-self-test-guide)** | `支配手记` | `2025-04-04` |
-| `VOL.2025.20` | **[《为什么 Sub 不能找自己的 Dom 做结婚对象？论 D/s 权力关系与世俗婚姻的天然悖论》](https://idom.cc/archives/why-sub-should-not-marry-dom)** | `规则与安全` | `2025-01-20` |
-| `VOL.2024.19` | **[《阅读清单：重构精神秩序的 5 本书》](https://idom.cc/archives/yue-du-qing-dan-chong-gou-jing-shen-zhi-xu-de-5-ben-shu)** | `支配手记` | `2024-11-22` |
-| `VOL.2024.18` | **[《每周思考题：写下你最渴望被规约的一个坏习惯》](https://idom.cc/archives/mei-zhou-si-kao-ti-xie-xia-ni-zui-ke-wang-bei-gui-yue-de-yi-ge-pi-xi-guan)** | `支配手记` | `2024-09-22` |
-| `VOL.2024.17` | **[《为什么真正的臣服只有单向忠诚？批判世俗一夫一妻规训与主权的非对称法则》](https://idom.cc/archives/unilateral-sovereignty-asymmetric-devotion-order)** | `支配手记` | `2024-08-08` |
-| `VOL.2024.16` | **[《D/s 关系中的唯一性与排他欲：当 Sub 要求“只有她一个”时在索要什么？》](https://idom.cc/archives/exclusivity-in-ds-relationships)** | `支配手记` | `2024-07-22` |
-| `VOL.2024.15` | **[《Sub-drop 应对全指南：深度臣服后的情绪断崖与事后安抚（Aftercare）》](https://idom.cc/archives/sub-drop-aftercare-guide)** | `规则与安全` | `2024-05-21` |
-| `VOL.2024.14` | **[《痛感的心理阈值与情绪释放：为什么受控的戒尺能终结现代人的精神内耗？》](https://idom.cc/archives/pain-threshold-and-emotional-release)** | `戒尺与玫瑰` | `2024-03-20` |
-| `VOL.2024.13` | **[《从“讨宠巨婴”到“求罚的蓄意违抗”：为什么唯有天生的上位者气场能接住真 Brat 的火山喷发？》](https://idom.cc/archives/true-brat-deliberate-defiance-zeigarnik-tension-and-natural-dominant-gravity)** | `支配手记` | `2024-02-14` |
-| `VOL.2024.12` | **[《为什么真正的 Dom 收人如履薄冰？剥离《小王子》的温情童话，论 D/s 契约前的冷酷试探》](https://idom.cc/archives/why-true-dom-rarely-circulates-costly-signaling-and-cold-screening)** | `支配手记` | `2024-02-01` |
-| `VOL.2024.11` | **[《如何辨别真伪 Dom（支配者）：警惕绕过现实择偶门槛的低劣索取者》](https://idom.cc/archives/how-to-identify-real-dom)** | `规则与安全` | `2024-01-20` |
-| `VOL.2023.10` | **[《安全词（Safeword）不是认输：为什么在 D/s 关系里 Sub 比 M 更需要安全词？》](https://idom.cc/archives/safeword-trust-protocol)** | `规则与安全` | `2023-11-22` |
-| `VOL.2023.09` | **[《为什么是戒尺而非绳索？心理惩戒、诛心之痛与 D/s 和 SM 的本质分野》](https://idom.cc/archives/why-the-ruler-psychological-punishment-ds-vs-sm-difference)** | `支配手记` | `2023-10-28` |
-| `VOL.2023.08` | **[《克制：一个合格 Dom 与 S 的自我修养及心理容器边界》](https://idom.cc/archives/restraint-of-a-true-dominant)** | `支配手记` | `2023-09-23` |
+| `VOL.2026.30` | **[《无占有的权威：克制、戒尺与心理容器的门槛》](https://idom.cc/archives/restraint-of-a-true-dominant)** | `支配手记` | `2026-12-23` |
+| `VOL.2026.29` | **[《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)** | `规则与安全` | `2026-12-22` |
+| `VOL.2026.28` | **[《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)** | `支配手记` | `2026-07-02` |
+| `VOL.2026.27` | **[《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)** | `支配手记` | `2026-06-21` |
+| `VOL.2026.26` | **[《为什么被父亲娇惯的宠儿反而容易成为真正的 Sub 和 M？论特权失重、享乐钝化与卸下皇冠的心理必然》](https://idom.cc/archives/why-pampered-privileged-women-become-true-submissives)** | `戒尺与玫瑰` | `2026-05-20` |
+| `VOL.2026.25` | **[《亚文化作为叛逆勋章：为什么自称 Brat 的伪 Sub 与“伪女同”本质上是同一种身份表演？》](https://idom.cc/archives/subculture-rebellion-performative-sub-brat-psychology)** | `支配手记` | `2026-04-18` |
+| `VOL.2025.24` | **[《为什么很多女生的 Sub 与 M 属性只是“叶公好龙”？论青春期情感忽视、难以启齿的欲望与高潮错觉固化》](https://idom.cc/archives/adolescent-emotional-neglect-fantasy-pseudo-sub-masochism)** | `支配手记` | `2025-11-22` |
+| `VOL.2025.23` | **[《为什么年轻女性普遍迷恋“年上”？论神经发育时差、主体间承认与 D/s 移情权威的崩解》](https://idom.cc/archives/why-young-women-submissives-crave-older-dominant-men)** | `支配手记` | `2025-09-07` |
+| `VOL.2025.22` | **[《既然认领了臣服，就别立贞洁牌坊：论 D/s 关系中“谈欲色变”的伪善与感官的祭坛意义》](https://idom.cc/archives/ds-hypocrisy-of-asexual-platonism-and-boundless-psychological-pleasure)** | `支配手记` | `2025-07-08` |
+| `VOL.2025.21` | **[《如何区分自己是真正的Sub或M还是单纯缺爱？别拿D/s臣服当成换取陪伴的筹码》](https://idom.cc/archives/distinguish-true-submissive-from-loneliness-need-for-company)** | `支配手记` | `2025-06-21` |
+| `VOL.2025.20` | **[《为什么市面上 90% 的 D/s 属性测试都是玩具？附 280 项完整版 D/s 自测表（Checklist）使用指南》](https://idom.cc/archives/bdsm-checklist-self-test-guide)** | `支配手记` | `2025-04-04` |
+| `VOL.2025.19` | **[《为什么 Sub 不能找自己的 Dom 做结婚对象？论 D/s 权力关系与世俗婚姻的天然悖论》](https://idom.cc/archives/why-sub-should-not-marry-dom)** | `规则与安全` | `2025-01-20` |
+| `VOL.2024.18` | **[《阅读清单：重构精神秩序的 5 本书》](https://idom.cc/archives/yue-du-qing-dan-chong-gou-jing-shen-zhi-xu-de-5-ben-shu)** | `支配手记` | `2024-11-22` |
+| `VOL.2024.17` | **[《每周思考题：写下你最渴望被规约的一个坏习惯》](https://idom.cc/archives/mei-zhou-si-kao-ti-xie-xia-ni-zui-ke-wang-bei-gui-yue-de-yi-ge-pi-xi-guan)** | `支配手记` | `2024-09-22` |
+| `VOL.2024.16` | **[《为什么真正的臣服只有单向忠诚？批判世俗一夫一妻规训与主权的非对称法则》](https://idom.cc/archives/unilateral-sovereignty-asymmetric-devotion-order)** | `支配手记` | `2024-08-08` |
+| `VOL.2024.15` | **[《D/s 关系中的唯一性与排他欲：当 Sub 要求“只有她一个”时在索要什么？》](https://idom.cc/archives/exclusivity-in-ds-relationships)** | `支配手记` | `2024-07-22` |
+| `VOL.2024.14` | **[《Sub-drop 应对全指南：深度臣服后的情绪断崖与事后安抚（Aftercare）》](https://idom.cc/archives/sub-drop-aftercare-guide)** | `规则与安全` | `2024-05-21` |
+| `VOL.2024.13` | **[《痛感的心理阈值与情绪释放：为什么受控的戒尺能终结现代人的精神内耗？》](https://idom.cc/archives/pain-threshold-and-emotional-release)** | `戒尺与玫瑰` | `2024-03-20` |
+| `VOL.2024.12` | **[《从“讨宠巨婴”到“求罚的蓄意违抗”：为什么唯有天生的上位者气场能接住真 Brat 的火山喷发？》](https://idom.cc/archives/true-brat-deliberate-defiance-zeigarnik-tension-and-natural-dominant-gravity)** | `支配手记` | `2024-02-14` |
+| `VOL.2024.11` | **[《为什么真正的 Dom 收人如履薄冰？剥离《小王子》的温情童话，论 D/s 契约前的冷酷试探》](https://idom.cc/archives/why-true-dom-rarely-circulates-costly-signaling-and-cold-screening)** | `支配手记` | `2024-02-01` |
+| `VOL.2024.10` | **[《如何辨别真伪 Dom（支配者）：警惕绕过现实择偶门槛的低劣索取者》](https://idom.cc/archives/how-to-identify-real-dom)** | `规则与安全` | `2024-01-20` |
+| `VOL.2023.09` | **[《安全词（Safeword）不是认输：为什么在 D/s 关系里 Sub 比 M 更需要安全词？》](https://idom.cc/archives/safeword-trust-protocol)** | `规则与安全` | `2023-11-22` |
+| `VOL.2023.08` | **[《为什么是戒尺而非绳索？心理惩戒、诛心之痛与 D/s 和 SM 的本质分野》](https://idom.cc/archives/why-the-ruler-psychological-punishment-ds-vs-sm-difference)** | `支配手记` | `2023-10-28` |
 | `VOL.2023.07` | **[《当安全词失效：解析高敏 Sub 的讨好型冻结与前额叶失语》](https://idom.cc/archives/high-sensitive-sub-fawning-freeze-safeword)** | `支配手记` | `2023-08-17` |
 | `VOL.2023.06` | **[《为什么我们迷恋秩序感与臣服？从进化心理学看 D/s 关系中的确定性安全》](https://idom.cc/archives/why-we-crave-order-and-submission)** | `支配手记` | `2023-07-23` |
 | `VOL.2023.05` | **[《高潮后的变脸与羞耻内耗：为什么真正的臣服绝不建立在性欲之上》](https://idom.cc/archives/post-climax-sub-shame-attitude-shift-true-submission)** | `支配手记` | `2023-06-04` |
