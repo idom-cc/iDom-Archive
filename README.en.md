@@ -33,22 +33,22 @@
 ## ✒️ Featured Dossiers
 
 ### 01. [Chosen Structure: What True Submission Surrenders—and What It Refuses to Surrender](https://idom.cc/en/archives/chosen-structure-what-true-submission-surrenders)
-<sub>Collection: <b>Protocols & Echoes</b> | Cataloged: <code>2026-12-24</code> | <a href="https://idom.cc/en/archives/chosen-structure-what-true-submission-surrenders">Read Full Dossier ↗</a></sub>
+<sub>Collection: **Protocols & Echoes** | Cataloged: `2026-12-24` | [Read Full Dossier ↗](https://idom.cc/en/archives/chosen-structure-what-true-submission-surrenders)</sub>
 
 > **Abstract**: Why independent women choose D/s submission: mapping The Burden of Self-Command, what genuine submission entrusts, and what agency it refuses to surrender.
 
 ### 02. [Authority Without Ownership: Restraint, the Ruler, and the Architecture of a Psychological Container](https://idom.cc/en/archives/restraint-of-a-true-dominant)
-<sub>Collection: <b>Dominance Notes</b> | Cataloged: <code>2026-12-23</code> | <a href="https://idom.cc/en/archives/restraint-of-a-true-dominant">Read Full Dossier ↗</a></sub>
+<sub>Collection: **Dominance Notes** | Cataloged: `2026-12-23` | [Read Full Dossier ↗](https://idom.cc/en/archives/restraint-of-a-true-dominant)</sub>
 
 > **Abstract**: Real dominant vs. narcissist in D/s: why genuine dominance begins with self-restraint, the ruler, and a finite psychological container without ownership.
 
 ### 03. [The Ethics of Guidance: The Abyss Behind Psychological Authority](https://idom.cc/en/archives/ethics-of-guidance-abyss-behind-psychological-authority)
-<sub>Collection: <b>Rules & Safety</b> | Cataloged: <code>2026-12-22</code> | <a href="https://idom.cc/en/archives/ethics-of-guidance-abyss-behind-psychological-authority">Read Full Dossier ↗</a></sub>
+<sub>Collection: **Rules & Safety** | Cataloged: `2026-12-22` | [Read Full Dossier ↗](https://idom.cc/en/archives/ethics-of-guidance-abyss-behind-psychological-authority)</sub>
 
 > **Abstract**: Why SSC and RACK fall short under sustained psychological authority: separating ethical D/s guidance from emotional manipulation through fiduciary restraint.
 
 ### 04. [Why Even "Shyness" Is a Disgraceful Betrayal of Soul and Contract in D/s Order](https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
-<sub>Collection: <b>Dominance Notes</b> | Cataloged: <code>2026-07-02</code> | <a href="https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission">Read Full Dossier ↗</a></sub>
+<sub>Collection: **Dominance Notes** | Cataloged: `2026-07-02` | [Read Full Dossier ↗](https://idom.cc/en/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)</sub>
 
 > **Abstract**: A phenomenological and existential indictment of squeamishness and coy resistance in D/s dynamics: why the body and its senses are the irreplaceable physical altar of psychological dominance, and why a Submissive's "shyness" before the Dominant is never innocence—it is hoarded narcissism, an insult to the man commanding her, and a cowardly betrayal of her own soul.
 >
@@ -57,7 +57,7 @@
 > - **Key Excerpt 03**: 03 / The Law of Order: Feeling ashamed of your own hunger insults the Dominant and betrays the true soul you spent years struggling to confront. Real devotion knows only absolute transparency.
 
 ### 05. [Why Women Who Were Bullied Feel Arousal in Humiliation—and Crushing Guilt Afterward: Repetition Compulsion, the Erotization of Trauma, and Redemption Through D/s Order](https://idom.cc/en/archives/trauma-erotization-repetition-compulsion-sub-redemption)
-<sub>Collection: <b>Dominance Notes</b> | Cataloged: <code>2026-06-21</code> | <a href="https://idom.cc/en/archives/trauma-erotization-repetition-compulsion-sub-redemption">Read Full Dossier ↗</a></sub>
+<sub>Collection: **Dominance Notes** | Cataloged: `2026-06-21` | [Read Full Dossier ↗](https://idom.cc/en/archives/trauma-erotization-repetition-compulsion-sub-redemption)</sub>
 
 > **Abstract**: A clinical, unsentimental analysis of why women who endured peer bullying in youth often experience acute arousal from humiliation and dominance as adults—followed by the shame of exposure and brutal self-reproach. Tracing neural pain-gating, Robert Stoller’s erotization of trauma, and Freud’s repetition compulsion, this essay examines the brain’s survival architecture and explains how a true Dominant uses safewords and aftercare to rewrite the script through order.
 >

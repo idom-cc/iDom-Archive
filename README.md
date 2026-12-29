@@ -35,22 +35,22 @@
 ## ✒️ 最新深度卷宗与核心痛点切片（Featured Dossiers）
 
 ### 01. [《自愿的秩序：真臣服交付什么，又绝不交付什么》](https://idom.cc/archives/chosen-structure-what-true-submission-surrenders)
-<sub>📂 隶属分卷：<b>指令与回响</b> ｜ 🗓️ 归档日期：<code>2026-12-24</code> ｜ 🔗 <a href="https://idom.cc/archives/chosen-structure-what-true-submission-surrenders">阅读完整卷宗 ↗</a></sub>
+<sub>📂 隶属分卷：**指令与回响** ｜ 🗓️ 归档日期：`2026-12-24` ｜ 🔗 [阅读完整卷宗 ↗](https://idom.cc/archives/chosen-structure-what-true-submission-surrenders)</sub>
 
 > **提要**：回应现代自由主义对自愿臣服的软弱指控，清扫亚文化市场中混淆顺从、依附与表演的伪臣服乱象，以清晰的交付清单与底线红线阐明“秩序即自由，臣服即归宿”的主体性根基。
 
 ### 02. [《无占有的权威：克制、戒尺与心理容器的门槛》](https://idom.cc/archives/restraint-of-a-true-dominant)
-<sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-12-23</code> ｜ 🔗 <a href="https://idom.cc/archives/restraint-of-a-true-dominant">阅读完整卷宗 ↗</a></sub>
+<sub>📂 隶属分卷：**支配手记** ｜ 🗓️ 归档日期：`2026-12-23` ｜ 🔗 [阅读完整卷宗 ↗](https://idom.cc/archives/restraint-of-a-true-dominant)</sub>
 
 > **提要**：剥离把恐吓与占有欲误认作权威的伪支配幻觉，以“执戒尺者，心存敬畏”确立戒尺的自我约束本质，阐明心理容器的有限承托边界与冷峻筛选门槛，界定权力有限而责任持续不可转嫁的无占有权威。
 
 ### 03. [《引导的伦理：精神权威背后的深渊》](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)
-<sub>📂 隶属分卷：<b>规则与安全</b> ｜ 🗓️ 归档日期：<code>2026-12-22</code> ｜ 🔗 <a href="https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority">阅读完整卷宗 ↗</a></sub>
+<sub>📂 隶属分卷：**规则与安全** ｜ 🗓️ 归档日期：`2026-12-22` ｜ 🔗 [阅读完整卷宗 ↗](https://idom.cc/archives/ethics-of-guidance-abyss-behind-psychological-authority)</sub>
 
 > **提要**：直指 SSC 与 RACK 准入式程序伦理在跨时间精神支配中的结构性盲区，划清自主内化与依赖萎缩、心理容器与情感操控的硬边界，以权威的受托重量阐明“引路之人，目有深渊”的现实法则。
 
 ### 04. [《为什么在 D/s 秩序里连“害羞”都是对灵魂与契约的可耻背叛？》](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)
-<sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-07-02</code> ｜ 🔗 <a href="https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission">阅读完整卷宗 ↗</a></sub>
+<sub>📂 隶属分卷：**支配手记** ｜ 🗓️ 归档日期：`2026-07-02` ｜ 🔗 [阅读完整卷宗 ↗](https://idom.cc/archives/altar-of-senses-shame-as-betrayal-in-ds-submission)</sub>
 
 > **提要**：以现象学与存在主义手术刀彻底剖开 D/s 关系中“谈欲色变”与“欲拒还迎”的伪善本质：阐明肉身与感官为何是精神统御不可替代的实体祭坛，并直指顺从者在上位者面前的“害羞”并非纯情，而是自恋的保留地，是对引导者的亵渎，更是对自己真实灵魂的懦弱背叛。
 >
@@ -59,7 +59,7 @@
 > - **核心切片 03**：03 / 秩序法则：替自己的欲望感到羞耻，既是在侮辱接管你的人，更是在背叛你苦熬多年才敢面对的真实灵魂；真正的虔诚唯有彻底的透明。
 
 ### 05. [《为什么曾受欺凌的女生会对羞辱产生快感并伴随剧烈自责？论强迫性重复、创伤色情化与 D/s 秩序救赎》](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)
-<sub>📂 隶属分卷：<b>支配手记</b> ｜ 🗓️ 归档日期：<code>2026-06-21</code> ｜ 🔗 <a href="https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption">阅读完整卷宗 ↗</a></sub>
+<sub>📂 隶属分卷：**支配手记** ｜ 🗓️ 归档日期：`2026-06-21` ｜ 🔗 [阅读完整卷宗 ↗](https://idom.cc/archives/trauma-erotization-repetition-compulsion-sub-redemption)</sub>
 
 > **提要**：深度共情并解构为何早年遭受过同伴欺凌的女生，成年后会对羞辱与压制产生强烈快感，却又在事后陷入“被看穿的羞耻”与自责：从神经痛感熔断、斯托勒“创伤色情化”与弗洛伊德“强迫性重复”揭示其大脑自救本质，并阐明真正的上位者如何通过安全词与事后安抚完成秩序救赎。
 >
